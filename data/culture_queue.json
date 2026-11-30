@@ -55,17 +55,6 @@
     "overview": null
   },
   {
-    "id": "408837",
-    "kind": "exhibition",
-    "start": "20261015",
-    "title": "《Things We Found in the Woods 숲을 지나 남은 자국들》",
-    "place": "더마구",
-    "area": "경기",
-    "price": "18,000~27,000원",
-    "addr": "경기도 양평군 서종면 사랑제길 11-107 문호리 244-1",
-    "overview": null
-  },
-  {
     "id": "409655",
     "kind": "exhibition",
     "start": "20261020",
@@ -121,17 +110,6 @@
     "overview": null
   },
   {
-    "id": "409364",
-    "kind": "exhibition",
-    "start": "20261104",
-    "title": "[스페이스 하이] 변대용 개인전 《꽃들의 연대(Solidarity of Flowers)》",
-    "place": "부산문화재단",
-    "area": "부산",
-    "price": "무료",
-    "addr": "부산광역시 남구 우암로 84-1 부산문화재단",
-    "overview": null
-  },
-  {
     "id": "408058",
     "kind": "exhibition",
     "start": "20261105",
@@ -162,28 +140,6 @@
     "area": "서울",
     "price": "무료",
     "addr": "서울특별시 용산구 소월로44길 29 이태원동 258-244",
-    "overview": null
-  },
-  {
-    "id": "409021",
-    "kind": "exhibition",
-    "start": "20261106",
-    "title": "로렌리 《뉴 앙데팡당: 힛 더 스팟 Part.3》",
-    "place": "양평군립미술관",
-    "area": "경기",
-    "price": "무료",
-    "addr": "경기도 양평군 양평읍 문화복지길 2 양평군립미술관",
-    "overview": null
-  },
-  {
-    "id": "409084",
-    "kind": "exhibition",
-    "start": "20261106",
-    "title": "최주연 《뉴 앙데팡당: 힛 더 스팟 Part.3》",
-    "place": "양평군립미술관",
-    "area": "경기",
-    "price": "무료",
-    "addr": "경기도 양평군 양평읍 문화복지길 2 양평군립미술관",
     "overview": null
   },
   {
@@ -231,6 +187,17 @@
     "overview": null
   },
   {
+    "id": "409790",
+    "kind": "exhibition",
+    "start": "20261110",
+    "title": "꿈을 그리는 스튜디오",
+    "place": "한국만화박물관",
+    "area": "경기",
+    "price": "일반권 5,000원",
+    "addr": "경기도 부천시 길주로 1 한국만화박물관",
+    "overview": null
+  },
+  {
     "id": "407973",
     "kind": "exhibition",
     "start": "20261111",
@@ -239,17 +206,6 @@
     "area": "서울",
     "price": "무료",
     "addr": "서울특별시 강남구 선릉로 668 강남문화재단",
-    "overview": null
-  },
-  {
-    "id": "407974",
-    "kind": "exhibition",
-    "start": "20261111",
-    "title": "[아트뮤지엄 려 대관전시] 제29회 여주미술협회 정기전 火·水·木·金·土",
-    "place": "여주미술관",
-    "area": "경기",
-    "price": "무료",
-    "addr": "경기도 여주시 세종로 394-36 점봉동 430-40",
     "overview": null
   },
   {
@@ -374,17 +330,6 @@
     "overview": "이연서 · 선(線)으로 빚은 선(禪) \n \n\n \n 2026.11.17 – 11.30 · OPENING | NOV 17, 5 PM \n \n\n \n <선(線)으로 빚은 선(禪)>은 한국화의 선과 도자기의 형태를 통해, 행위가 곧 마음을 돌아보는 시간이 될 수 있음을 보여준다. \n \n\n \n 붓끝이 남긴 선과 손이 빚은 흙은 재료와 형식은 다르지만, 여백과 빈 공간이라는 공통의 감각으로 이어진다. \n \n\n \n 이연서는 먹의 번짐, 흙의 굴곡, 구워진 표정 같은 우연을 결함이 아닌 작업의 일부로 받아들이며, 덜어 내고 멈추는 과정 속에서 전통의 정신을 오늘의 언어로 새롭게 말한다. \n \n\n \n \nhttps://youtu.be/gqzOrfqESbg?si=e9rfcKkuVzK2avPF\n \n \n\n \n · 해운대구 달맞이길 65번길 56, 갤러리조이 \n \n\n \n · 10:30am - 6:30pm, MON - SAT (12-1PM OFF) \n \n\n \n · 해당 전시는 별도의 예약이나 입장료가 없는 자유 관람 전시입니다. \n \n\n \n 051-746-5030 / galleryjoy@daum.net"
   },
   {
-    "id": "408525",
-    "kind": "exhibition",
-    "start": "20261117",
-    "title": "이정숙 : 사색의 개화",
-    "place": "KR갤러리",
-    "area": "광주",
-    "price": "무료관람",
-    "addr": "전남광주통합특별시 목포시 평화로 38 6층",
-    "overview": null
-  },
-  {
     "id": "408645",
     "kind": "exhibition",
     "start": "20261117",
@@ -407,39 +352,6 @@
     "overview": null
   },
   {
-    "id": "408833",
-    "kind": "exhibition",
-    "start": "20261117",
-    "title": "2026 인천아트플랫폼 지역연계 프로젝트 <IAP 아트랩> 개항장 공예마을 《개항장을 잇다》",
-    "place": "인천아트플랫폼",
-    "area": "인천",
-    "price": "무료",
-    "addr": "인천광역시 제물포구 제물량로218번길 3 인천아트플랫폼",
-    "overview": null
-  },
-  {
-    "id": "408834",
-    "kind": "exhibition",
-    "start": "20261117",
-    "title": "2026 인천아트플랫폼 지역연계 프로젝트 <IAP 아트랩> 문아트랩 《찍는 상점: 도시산수 》",
-    "place": "인천아트플랫폼",
-    "area": "인천",
-    "price": "무료",
-    "addr": "인천광역시 제물포구 제물량로218번길 3 인천아트플랫폼",
-    "overview": null
-  },
-  {
-    "id": "408905",
-    "kind": "exhibition",
-    "start": "20261117",
-    "title": "예본교회-한국독립교회 선교단체연합회KAICAM <첫사랑>",
-    "place": "애니메이션박물관",
-    "area": "강원",
-    "price": "[홈페이지 참고]",
-    "addr": "강원특별자치도 춘천시 서면 박사로 854 애니메이션박물관",
-    "overview": null
-  },
-  {
     "id": "408398",
     "kind": "exhibition",
     "start": "20261118",
@@ -459,28 +371,6 @@
     "area": "서울",
     "price": "무료",
     "addr": "서울특별시 중구 을지로5길 26 센터원 서관 2층(전시실)",
-    "overview": null
-  },
-  {
-    "id": "408506",
-    "kind": "exhibition",
-    "start": "20261119",
-    "title": "2026 ACC 크리에이터스 레지던시 전시 《사변적 공동체》",
-    "place": "국립아시아문화전당 문화창조원 복합 7관",
-    "area": "광주",
-    "price": "무료",
-    "addr": "전남광주통합특별시 동구 문화전당로 38 국립아시아문화전당",
-    "overview": null
-  },
-  {
-    "id": "408829",
-    "kind": "exhibition",
-    "start": "20261119",
-    "title": "윤지원 <북극성>",
-    "place": "갤러리 스페이스포포",
-    "area": "부산",
-    "price": "무료관람",
-    "addr": "부산광역시 금정구 금정로 79 3층",
     "overview": null
   },
   {
@@ -539,17 +429,6 @@
     "overview": null
   },
   {
-    "id": "409026",
-    "kind": "exhibition",
-    "start": "20261120",
-    "title": "창동레지던시 입주보고서 2026",
-    "place": "국립현대미술관 창동레지던시",
-    "area": "서울",
-    "price": "무료",
-    "addr": "서울특별시 도봉구 덕릉로 257 국립현대미술관 창동레지던시",
-    "overview": null
-  },
-  {
     "id": "409031",
     "kind": "exhibition",
     "start": "20261120",
@@ -594,28 +473,6 @@
     "overview": null
   },
   {
-    "id": "409372",
-    "kind": "exhibition",
-    "start": "20261122",
-    "title": "2026 제52회 부산미술대전 - 판화,수채화,디자인",
-    "place": "부산광역시청 제1전시실",
-    "area": "부산",
-    "price": "무료",
-    "addr": "부산 연제구 중앙대로 1001 부산광역시청",
-    "overview": null
-  },
-  {
-    "id": "408776",
-    "kind": "exhibition",
-    "start": "20261123",
-    "title": "대전광역시 서예진흥원 <제5회 여산 이성배 초서전>",
-    "place": "대전광역시 서예진흥원",
-    "area": "대전",
-    "price": "무료",
-    "addr": "대전광역시 중구 중앙로 119 7층",
-    "overview": null
-  },
-  {
     "id": "409447",
     "kind": "exhibition",
     "start": "20261123",
@@ -635,17 +492,6 @@
     "area": "부산",
     "price": "무료",
     "addr": "부산광역시 금정구 부산대학로50번길 49 1층",
-    "overview": null
-  },
-  {
-    "id": "408704",
-    "kind": "exhibition",
-    "start": "20261124",
-    "title": "김정윤 개인전 《연못의 모서리를 늘리는 방법》",
-    "place": "복합문화지구 누에",
-    "area": "전북",
-    "price": "무료",
-    "addr": "전북특별자치도 완주군 용진읍 완주로 462-9 복합문화지구 누에",
     "overview": null
   },
   {
@@ -671,17 +517,6 @@
     "overview": null
   },
   {
-    "id": "409279",
-    "kind": "exhibition",
-    "start": "20261124",
-    "title": "늘봄캘리그라피디자인협회 《제4회 협회전 ‘한 획의 쉼’》",
-    "place": "천안예술의전당",
-    "area": "충남",
-    "price": "무료",
-    "addr": "충청남도 천안시 동남구 성남면 종합휴양지로 185 천안예술의전당",
-    "overview": null
-  },
-  {
     "id": "409439",
     "kind": "exhibition",
     "start": "20261124",
@@ -690,28 +525,6 @@
     "area": "광주",
     "price": "성인 1,000원 / 어린이, 청소년, 대학생, 군인, 예술인 700원",
     "addr": "전남광주통합특별시 광양시 광양읍 순광로 660 전남미술관",
-    "overview": null
-  },
-  {
-    "id": "409528",
-    "kind": "exhibition",
-    "start": "20261124",
-    "title": "솔, 경계를 지우다",
-    "place": "강릉아트센터 제3전시실",
-    "area": "강원",
-    "price": "무료",
-    "addr": "강원특별자치도 강릉시 종합운동장길 84 강릉아트센터",
-    "overview": null
-  },
-  {
-    "id": "409537",
-    "kind": "exhibition",
-    "start": "20261124",
-    "title": "강릉원주대학교 조형예술·디자인학과 (섬유전공) 졸업전시",
-    "place": "강릉아트센터 제1전시실",
-    "area": "강원",
-    "price": "무료",
-    "addr": "강원특별자치도 강릉시 종합운동장길 84 강릉아트센터",
     "overview": null
   },
   {
@@ -737,23 +550,12 @@
     "overview": null
   },
   {
-    "id": "409657",
+    "id": "409783",
     "kind": "exhibition",
     "start": "20261124",
-    "title": "22th 이영란 개인전 -弄絃(농현)",
-    "place": "원주문화원",
-    "area": "강원",
-    "price": "무료",
-    "addr": "강원특별자치도 원주시 무실로 235 원주문화원",
-    "overview": null
-  },
-  {
-    "id": "409192",
-    "kind": "exhibition",
-    "start": "20261125",
-    "title": "김단아 개인전 《걷기, 중첩하는 기억 사이로》",
-    "place": "온수공간",
-    "area": "서울",
+    "title": "2026 의정부에 도착한 시선들 - 이나영 <번진 마음은 지우지 않기로 했다>",
+    "place": "의정부문화역 이음",
+    "area": "경기",
     "price": "무료",
     "addr": null,
     "overview": null
@@ -924,6 +726,28 @@
     "overview": null
   },
   {
+    "id": "409785",
+    "kind": "exhibition",
+    "start": "20261126",
+    "title": "월출미술인회 기획전 <영암-생태적 공존>",
+    "place": "영암군립 하정웅미술관",
+    "area": "광주",
+    "price": "무료",
+    "addr": "전남광주통합특별시 영암군 군서면 구림로 96 영암군립 하정웅미술관",
+    "overview": null
+  },
+  {
+    "id": "409792",
+    "kind": "exhibition",
+    "start": "20261126",
+    "title": "《모두의 정면》박천욱",
+    "place": "코소갤러리",
+    "area": "서울",
+    "price": "무료",
+    "addr": "서울특별시 중구 창경궁로5길 32 3층",
+    "overview": null
+  },
+  {
     "id": "409271",
     "kind": "exhibition",
     "start": "20261127",
@@ -965,6 +789,17 @@
     "area": "서울",
     "price": "무료",
     "addr": "서울특별시 중구 퇴계로27길 28 한영빌딩 지하1층 3호 와이아트갤러리",
+    "overview": null
+  },
+  {
+    "id": "409786",
+    "kind": "exhibition",
+    "start": "20261127",
+    "title": "[문막복지회관] 제11회 장애인과 비장애인의 어울림 회원전",
+    "place": "원주문화재단",
+    "area": "강원",
+    "price": "무료",
+    "addr": "강원특별자치도 원주시 향교길 77 남산골문화센터 신명관 4층, 원주문화재단",
     "overview": null
   },
   {
@@ -1034,6 +869,17 @@
     "overview": null
   },
   {
+    "id": "408184",
+    "kind": "traditional",
+    "start": "20261202",
+    "title": "사물놀이 진쇠 창단 35주년 기념공연: 사물놀이 진쇠",
+    "place": "서울남산국악당 크라운해태홀",
+    "area": "서울",
+    "price": "전석 30,000원",
+    "addr": null,
+    "overview": null
+  },
+  {
     "id": "408894",
     "kind": "exhibition",
     "start": "20261202",
@@ -1065,6 +911,17 @@
     "price": "무료",
     "addr": "부산광역시 해운대구 해운대해변로 30 부산 해운대구 해운대해변로 30",
     "overview": "소울아트스페이스는 2026년 12월 2일(수)부터 2027년 2월 23일(화)까지 기획전 《Blue to White : 내게 주는 선물》展을 개최한다. 이번 전시는 소울아트스페이스가 지속적으로 소개해 온 작가들의 작품가운데 겨울의 계절적 정서와 색채를 담아낸 피스들을 선별하여 선보인다. 참여작가는 김덕기, 압바스 키아로스타미(Abbas Kiarostami), 에바 알머슨(Eva Armisén), 이명호, 임창민, 차규선, 한성필, 피에로 스파다로(Piero Spadaro)등 총 8인이다."
+  },
+  {
+    "id": "409796",
+    "kind": "exhibition",
+    "start": "20261202",
+    "title": "대전광역시 서예진흥원 <세번째 금송 강중래 서전>",
+    "place": "대전광역시 서예진흥원",
+    "area": "대전",
+    "price": "무료",
+    "addr": "대전광역시 중구 중앙로 119 7층",
+    "overview": null
   },
   {
     "id": "409897",
