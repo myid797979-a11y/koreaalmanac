@@ -786,4 +786,216 @@ export const PLACE_NOTES: Record<string, PlaceNote> = {
     checked: '2026-11-13',
     override: true,
   },
+  // ── 2026-12-03 대표 명소 36곳 (C안: 노트 있는 장소만 구글 색인). 작성 에이전트 2 + 독립 검증 2 + 원문 재확인 ──
+  // Cheonmachong Tomb — https://xn--ok0b236bp0a.com/place/5641
+  "264117": {
+    fee: "Daereungwon grounds free; Cheonmachong adults ₩3,000; youth ₩2,000; children ₩1,000",
+    tip: "The Daereungwon grounds are free and stay open into the evening, so the tomb park makes a good after-dinner walk; only Cheonmachong, the one tomb you can go inside, charges admission. The main gate is open 09:00–22:00 with last entry at 21:30, while the rear gate and Cheonmachong close at 21:30. From Singyeongju KTX Station, bus 700 stops at the Daereungwon rear gate, about 40 minutes plus a five-minute walk; from the intercity and express bus terminals, buses 11 and 70 take about five minutes, or you can walk in about 15. Allow an hour or so for the grounds and the tomb. Paid parking is at the Daereungwon public car park, and the site is open every day of the year.",
+    checked: '2026-12-03',
+  },
+  // Korean Folk Village — https://www.koreanfolk.co.kr/
+  "264121": {
+    fee: "Day ticket: adults ₩37,000 weekdays / ₩39,000 weekends; children ₩30,000 / ₩32,000; foreign visitors ₩22,000 with passport (until end of 2026)",
+    tip: "Plan on at least half a day, as the village is large and the performances are spread through the day. This month the farmers' music (pungmul) show at house no. 37 is at 11:30 and 16:00 Monday to Thursday, and at 16:00 on Fridays, weekends and holidays. The winter festival runs from 28 November 2026 to 24 January 2027, with lit photo zones after dark and a daily 15:00 event at the old government office. Foreign visitors can buy a ₩22,000 ticket on showing a passport; the offer is listed until the end of 2026. There is no station nearby: from Sanggal Station (Suin–Bundang Line) Exit 3, or Suwon Station Exit 4, take bus 37 or 10-5. Rides open 30 minutes after the park, and re-entry is not allowed.",
+    checked: '2026-12-03',
+  },
+  // Andong Hahoe Village [UNESCO World Heritage] — http://www.hahoe.or.kr/coding/sub5/sub3.asp
+  "264148": {
+    fee: "Adults ₩5,000; ages 13–18 ₩2,500; ages 7–12 ₩1,500",
+    tip: "Buy your ticket at the office by the car park, then take the free shuttle bus to the village entrance; parking and the Hahoe World Mask Museum are also free. From Andong, city bus 210 runs to Hahoe in about 50 minutes (₩1,500 in cash), roughly every hour; check the return times when you arrive, as the last buses leave in the early evening. In winter, last admission is 16:30, so arrive by late morning to give yourself a few unhurried hours. Many houses are still family homes, so keep to the buildings that are open to visitors. Admission is free on 1 January and on the days of Seollal and Chuseok, and the information centre can arrange a heritage interpreter.",
+    checked: '2026-12-03',
+  },
+  // Lotte World — https://biz.sbs.co.kr/amp/article/20000297877
+  "264152": {
+    fee: "1-day pass: adults ₩67,000; ages 13–18 ₩58,000; children ₩50,000 (After 4: adults ₩55,000)",
+    tip: "Lotte World Adventure is mostly indoors, which makes it a reasonable choice on a cold or wet day; the outdoor Magic Island section is the part affected by weather. Some Lotte World Adventure facilities are being renovated from November 2026 to November 2027, so a few rides may be closed. Arrive before opening on weekends and during the Christmas season, when entry and ride queues are longest. Jamsil Station (Lines 2 and 8) Exit 4 is the easiest approach. Prices rose on 1 April 2026; an After 4 ticket, valid from 16:00, costs ₩55,000 for adults, and authorised resellers usually sell cheaper dated tickets to foreign visitors, who must show a passport at the gate. The Christmas projection show on Magic Castle runs until 31 December 2026, and the Magic Pass for priority boarding is sold separately.",
+    checked: '2026-12-03',
+  },
+  // Hallasan Mountain — https://www.fnnews.com/news/202609281104039884
+  "264172": {
+    fee: "Free (parking charged)",
+    tip: "Winter rules apply from 1 October 2026 to 31 March 2027. All trails open at 05:00, but you must pass the trailhead by 11:30 at Seongpanak and Gwaneumsa, 12:00 at Eorimok and Yeongsil and 10:00 at Donnaeko; on the summit routes the 11:30 cut-off also applies at the Jindallaebat and Samgakbong checkpoints, and you must leave the summit by 13:30. Summit hikes via Seongpanak (about 4.5 hours up) or Gwaneumsa need a booking on the Hallasan trail reservation system, which opens each month's slots at 09:00 on the first working day of the previous month; bring the QR code and ID. Crampons are essential after snow, and Seongpanak has no shop. Without a booking, Yeongsil or Eorimok to Witse-oreum gives snow views in about two hours.",
+    checked: '2026-12-03',
+  },
+  // Jeongbangpokpo Falls — https://mom-mom.net/travel/places/6968be64bf68e3999fcaf8ab
+  "264181": {
+    fee: "Adults ₩2,000; ages 7–24 ₩1,000; under 7 and 65+ free",
+    tip: "The falls are reached by a short but steep descent of stairs and rock paths from the ticket office, often wet with spray, so wear shoes with good grip; pushchairs are impractical. The whole visit takes less than an hour. Because Jeongbang closes in the late afternoon, it pairs well with Cheonjiyeon Falls, about five minutes away by car, which had new lighting installed in 2026; its evening opening was suspended after an accident in September 2026, so check whether it is open after dark before you go. The Lee Jung-seop Art Museum and Soesokkak are also close by, making an easy half-day in Seogwipo. From Jeju Airport, limousine bus 600 stops near the falls.",
+    checked: '2026-12-03',
+  },
+  // Woljeongsa Temple & Needle Fir Forest — https://news-wa.com/article/travel/tour-korea/2026/08/12/20260812500018
+  "264189": {
+    fee: "Free (parking charged)",
+    tip: "Admission has been free since May 2023, when cultural heritage fees at national park temples were abolished; you pay only for parking. The fir path runs about 1 km along a flat dirt track from the Iljumun Gate to Geumganggyo Bridge, so start at the gate and walk to the temple. Along the way you pass the preserved trunk of the 'grandfather fir'. Allow about two hours for the path and the temple. For a longer walk, the Seonjae-gil trail follows the valley about 9 km to Sangwonsa; in winter it may be under snow, so check conditions with the Korea National Park Service first. By rail, Jinbu (Odaesan) Station is about 1.5 hours from Seoul by KTX, with local buses and taxis to the temple from Jinbu.",
+    checked: '2026-12-03',
+  },
+  // Suwon Hwaseong Fortress [UNESCO World Heritage] — https://www.swcf.or.kr/?p=65
+  "264204": {
+    fee: "Fortress walls free; Hwaseong Haenggung adults ₩2,000; ages 13–18 and soldiers ₩1,500; children ₩1,000",
+    tip: "The walls are free and open at all hours, including after dark, but Hwaseong Haenggung, the palace inside, is ticketed: ₩2,000 for adults, open 09:00–18:00 with last entry at 17:00. Palace entry is free on the last Wednesday of each month and for visitors wearing hanbok. The palace night openings run only from May to early November, so in winter plan a daytime visit. Climbing to Seojangdae on Paldalsan gives the best overview of the walls. The Hwaseong Eocha tourist tram (₩6,000 for adults) saves some walking. There is a tourist information centre on the plaza outside Suwon Station. Allow half a day for the palace and a long stretch of the wall.",
+    checked: '2026-12-03',
+  },
+  // Bijarim Forest — https://xn--ok0b236bp0a.com/place/12549
+  "264224": {
+    fee: "Adults ₩3,000; youth and children ₩1,500",
+    tip: "Admission is ₩3,000 for adults and ₩1,500 for youths and children, and parking is free; last entry is at 17:00. The forest has two main routes: the Songi-gil, which can be managed with pushchairs and wheelchairs, and the narrower Osol-gil footpath on stony ground. Both pass the joined 'love tree' and the New Millennium tree. Allow an hour to an hour and a half for the full loop. The shade keeps the forest cool, and it is a good choice on a wet day. Bijarim is in Gujwa-eup in the north-east of the island, close to Manjanggul Lava Tube, so the two fit easily into one day.",
+    checked: '2026-12-03',
+  },
+  // Everland — https://mom-mom.net/travel/places/6affbba2531a471bad382c21
+  "264235": {
+    tip: "Ticket prices vary by date on a seasonal calendar, so check the price for your day on the official site or app; booking a dated ticket in advance through a reseller is usually cheaper than the gate. Download the Everland app before you go, since popular attractions such as Lost Valley and Panda World use its smart-queue system. In winter some outdoor rides may not run, but the Christmas festival continues until 31 December 2026, with a parade and evening fireworks, and the Snow Buster sledging area opens during December. From Gangnam Station, bus 5002 takes about an hour; by rail, take the Everline to Jeondae–Everland Station and change to the free shuttle bus. Allow a full day.",
+    checked: '2026-12-03',
+  },
+  // Manjanggul Lava Tube [National Geopark] — https://www.thetraveler.org/jejus-manjanggul-lava-tube-reopens-after-safety-upgrade/
+  "264236": {
+    fee: "Adults ₩4,000; youth and children ₩2,000",
+    tip: "Manjanggul reopened on 30 May 2026, after a closure that followed a rockfall in December 2023; the open section runs about 1 km from the second entrance to the lava column. It stays cool inside all year (roughly 11-15°C) and is wet and dim, so bring a light jacket and shoes with grip; the floor is uneven despite the new viewing decks and safety works. The walk to the column and back takes around an hour. Last entry is 17:00, and the cave is closed on the first Wednesday of each month. Bus 201 stops at Manjanggul Entrance (Manjanggul-ipgu) on the coast road, which is still a long walk inland from the cave, so a taxi from Gimnyeong is easier. Bijarim Forest is nearby in the same Gujwa area.",
+    checked: '2026-12-03',
+  },
+  // Nami Island — https://namisum.com/276
+  "264244": {
+    fee: "Adults ₩19,000 (includes return ferry); ages 13–18 and 70+ ₩16,000; 36 months–primary school ₩13,000",
+    tip: "Although the island is in Chuncheon, you reach it by ferry from Nami Island Wharf in Gapyeong, Gyeonggi-do; the crossing takes about five minutes and the ticket includes the return trip. The first boat leaves for the island at 08:00 and the last at 21:00 (last boat back 21:05), with sailings every 10–20 minutes from 09:00 to 18:00 and every 30 minutes outside those hours. From Gapyeong Station (ITX-Cheongchun or Gyeongchun Line) the wharf is about 1.5 km away: a 20-minute walk, or five minutes by bus 10-4 or taxi. From December to March, tickets bought after 18:01 or before 08:00 are charged at the reduced ₩13,000 rate, which suits an early or evening visit. A daily direct shuttle bus also runs from central Seoul.",
+    checked: '2026-12-03',
+  },
+  // Seoraksan Gwongeumseong Fortress — https://www.sorakcablecar.co.kr/
+  "264248": {
+    fee: "Cable car return: adults ₩16,000; 37 months–primary school ₩12,000",
+    tip: "The usual way up is the Seorak Cable Car from Sogongwon, about five minutes each way. The operator says there is no walking route back down, so you must ride both ways, and tickets are sold only as returns (adults ₩16,000). There is no advance booking: tickets are sold on the day at the ticket office, and at busy times you may wait for an allotted boarding time. Operating hours change daily with the season and weather and are posted on the operator's website, and strong wind can stop the service. The toilets at the top are waterless, so use the ones at Sogongwon first. If you take the last car up, you will have only about 20 minutes at the top. Sokcho city buses 7 and 7-1 terminate at the Seoraksan car park.",
+    checked: '2026-12-03',
+  },
+  // Gwangalli Beach — https://www.busan.go.kr/eng/beaches/1326145
+  "264250": {
+    tip: "Gwangan Station on Busan Metro Line 2 is the nearest stop; exits 3 and 5 both lead to the beach. The main reason to come in winter is the free Gwangalli M Drone Light Show, held every Saturday at 19:00 and 21:00 from October to February (20:00 and 22:00 from March to September). Each show lasts about 12 minutes, uses around 1,000 drones and can be watched from anywhere on the sand. Shows may be cancelled or delayed in bad weather, and Suyeong-gu streams them on its YouTube channel. The beachfront has a tourist information centre, toilets and paid parking. Busan city has published the drone schedule only to the end of 2026, so check the 2027 programme before planning around a January Saturday.",
+    checked: '2026-12-03',
+  },
+  // Cheomseongdae Observatory — https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4838
+  "264256": {
+    fee: "Free",
+    tip: "Admission is free, and Gyeongju city directs drivers to the Daereungwon car park next door. The adjoining Daereungwon tomb park is also free to enter, although Cheonmachong tomb inside it charges adults ₩3,000. Floodlights come on after sunset and stay on until 22:00, while the winter closing time is 21:00, so a late-afternoon visit lets you see the tower both in daylight and lit up. Donggung Palace and Wolji Pond is lit on the same schedule and makes a natural second stop for the evening; its ticket office closes at 21:30.",
+    checked: '2026-12-03',
+  },
+  // Gyeongju Bulguksa Temple [UNESCO World Heritage] — https://www.bulguksa.or.kr/bbs/content.php?co_id=application
+  "264261": {
+    hours: "Open from 09:00; last entry 17:00 (November–January), 17:30 (February and October), 18:00 (March–September)",
+    fee: "Free (car parking ₩2,000)",
+    tip: "Admission has been free since 4 May 2023, when the revised heritage law ended temple entry fees; car parking costs ₩2,000. Last entry depends on the month: 17:00 from November to January, 17:30 in February and October, and 18:00 from March to September. From central Gyeongju, buses 10 and 11 run from the bus terminal and bus 700 from Gyeongju KTX Station. Seokguram Grotto, listed with Bulguksa as one World Heritage site, is reached on bus 12 from Bulguksa, followed by about a ten-minute walk from its car park; confirm the return bus before you go up, as weather alerts can restrict access to Seokguram. Pets are not allowed.",
+    checked: '2026-12-03',
+    override: true,
+  },
+  // Jeonju Hanok Village [Slow City] — https://hanok.jeonju.go.kr/contents/en_place
+  "264285": {
+    hours: "Village streets open at all times; Gyeonggijeon Shrine closes at 18:00",
+    tip: "Start at Gyeonggijeon Shrine, the walled royal portrait shrine at the centre of the village: adults from outside Jeonju pay ₩3,000, and the ticket also covers the Royal Portrait Museum inside. The village site lists free entry on Culture Day, the last Wednesday of the month. Free history tours of the shrine with an English-speaking guide run at 11:00 and 14:00, according to the village's 2026 visitor map. Jeondong Catholic Cathedral opposite is free and open 09:00–17:00 outside mass times. The Hanok Village Tourist Information Centre at 99 Girin-daero is staffed around the clock (063-282-1330, or KakaoTalk channel 전주한옥마을). A repainting project on Gyeonggijeon's main hall was under way in late 2026.",
+    checked: '2026-12-03',
+  },
+  // Deoksugung Palace — https://royal.khs.go.kr/ROYAL/contents/R702000000.do?grpCode=gbg
+  "264316": {
+    fee: "Adults ₩1,000 (foreign visitors aged 19–64); free for foreign visitors aged 18 and under or 65 and over, visitors in hanbok, and every Wednesday",
+    tip: "Deoksugung is the palace to leave until evening: it stays open until 21:00 all year (last entry 20:00). Since August 2026 entry has been free every Wednesday under the expanded Culture Day scheme. City Hall Station is next to the palace: Daehanmun, the main gate, is a short walk from Exit 1 (Line 1) or Exit 12 (Line 2). The royal guard-changing ceremony takes place in front of Daehanmun at 11:00 and 14:00 from Tuesday to Sunday and is free to watch. A rise in palace admission fees once planned for January 2027 had no fixed start date at the October 2026 parliamentary audit, so check the price at the gate.",
+    checked: '2026-12-03',
+  },
+  // Seoul Namsan Park — https://parks.seoul.go.kr/content.do?key=2604300012
+  "264320": {
+    tip: "Private cars and taxis have been barred from Namsan Park since 2005, and large tour buses since 2021, so the summit is reached on foot, by cable car or by the Namsan circular buses. Hoehyeon Station (Line 4) Exit 4 is about eight minutes' walk from Baekbeom Square; Myeongdong Station Exit 3 or 4 is about ten minutes from the cable car; and bus 01B leaves from Exit 6 of Dongguk University Station (Line 3). For a gentler walk, the park has a 7.5 km ring trail and, since October 2025, the 1.63 km Sky Forest Trail, most of it step-free. N Seoul Tower is open 10:30–22:00 on weekdays and 10:00–23:00 at weekends and on public holidays.",
+    checked: '2026-12-03',
+  },
+  // Gyeongbokgung Palace — https://royal.khs.go.kr/ROYAL/contents/R702000000.do?grpCode=gbg
+  "264337": {
+    fee: "Adults ₩3,000 (foreign visitors aged 19–64); free for foreign visitors aged 18 and under or 65 and over, and for visitors in hanbok",
+    tip: "Gyeongbokgung Station (Line 3) Exit 5 is about two minutes' walk from the palace. Winter hours are short: from November to February the palace closes at 17:00 with last entry at 16:00, so arrive by early afternoon. Free English tours run at 11:00, 13:30 and 15:30 every day except Tuesday, starting in front of the information office inside Heungnyemun Gate and lasting 60–90 minutes; groups of fewer than ten need no booking. Unlike the other palaces, Gyeongbokgung is excluded from the free-Wednesday Culture Day scheme because of crowding concerns. A palace fee rise once planned for January 2027 had no confirmed start date at the October 2026 parliamentary audit; check the price on arrival.",
+    checked: '2026-12-03',
+  },
+  // Changdeokgung Palace Complex [UNESCO World Heritage Site] — https://royal.khs.go.kr/ROYAL/contents/R702000000.do?grpCode=gbg
+  "264348": {
+    fee: "Palace: adults ₩3,000 (foreign visitors aged 19–64); free for foreign visitors aged 18 and under or 65 and over, visitors in hanbok, and every Wednesday. Secret Garden: extra ₩5,000 (ages 7–18 ₩2,500)",
+    tip: "Anguk Station (Line 3) Exit 3 is the usual approach to Donhwamun, the main gate. The Secret Garden can only be visited at fixed entry times, on a separate ticket bought on top of palace admission: half of each session's places go on sale online from 10:00 six days ahead, and the rest on site from 09:00 on the day. Late arrivals are neither admitted nor refunded, and the garden entrance is more than 15 minutes' walk from Geumhomun Gate. English tours of the palace halls run at 10:15 and 13:15, Tuesday to Sunday, without booking. Since October 2026 the palace halls, but not the garden, are free every Wednesday. The Okryucheon area is closed for repairs.",
+    checked: '2026-12-03',
+  },
+  // Donggung Palace and Wolji Pond — https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4838
+  "264367": {
+    fee: "Adults ₩3,000; youth ₩2,000; children ₩1,000; free for ages 6 and under and 65 and over",
+    tip: "This is an evening site: the floodlights come on after sunset and stay on until 22:00, and most people come for the reflections of the rebuilt pavilions in the pond. Ticket sales stop at 21:30, and Gyeongju city warns that if you arrive close to that time the evening crowds may stop you getting in, so aim to arrive around dusk. The site's own car park is free. To see what was found in the pond, including a wooden boat, visit the Wolji Gallery at Gyeongju National Museum, which is free. Cheomseongdae is lit on the same schedule and is easy to combine on the same evening.",
+    checked: '2026-12-03',
+  },
+  // Cheonjiyeonpokpo Falls [UNESCO Global Geopark] — https://eticket.seogwipo.go.kr/contents?bmcode=cheonjiyeon
+  "264588": {
+    fee: "Adults ₩2,000; ages 7–24 ₩1,000; free for ages 6 and under and 65 and over",
+    tip: "From the ticket office near Seogwipo Port, a paved path leads through subtropical woodland in the gorge to the plunge pool; allow about 30 minutes for the walk there and back. The city's e-ticket site lists opening hours of 09:00–22:00, with last entry at 21:20. After a visitor died in a fall into the water while taking photographs in September 2026, Seogwipo city temporarily suspended evening opening and said it would review safety measures, so check before planning a night visit. Jeju residents enter free.",
+    checked: '2026-12-03',
+  },
+  // Gwangjang Market — https://mediahub.seoul.go.kr/archives/2013463
+  "273761": {
+    tip: "Jongno 5-ga Station (Line 1) Exit 8 is the closest; Euljiro 4-ga Station (Lines 2 and 5) Exit 4 is about 100 m away. The general market (09:00–18:00) and the vintage-clothing arcade (10:00–19:00) close on Sundays, but the food alley opens every day from 09:00 to 23:00, so Sunday works if you only want to eat. South Gate 1 is the entrance facing Cheonggyecheon Stream. Queues for the best-known yukhoe (raw beef) stalls can spill across the narrow lanes, so check that you are joining a queue and not the flow of people walking through.",
+    checked: '2026-12-03',
+  },
+  // Bukchon Hanok Village — https://news.seoul.go.kr/culture/archives/526017
+  "561382": {
+    tip: "The Bukchon-ro 11-gil area, the most photographed stretch, is a designated red zone: tourists may enter only between 10:00 and 17:00, and since March 2025 sightseeing there outside those hours can bring a ₩100,000 fine. Residents, shop customers, overnight guests and people simply passing through are exempt, but taking photos or lingering counts as tourism. Since early 2026, tour buses with more than 16 seats have been barred from about 2.3 km of Bukchon's main streets. Anguk Station (Line 3) is the nearest stop. A good first stop is the Bukchon Culture Center at 37 Gyedong-gil, a public hanok with free entry and a 40-minute guided hanok programme; it is closed on Mondays.",
+    checked: '2026-12-03',
+  },
+  // Seoul Forest — https://seoulforest.or.kr/info/park-info
+  "789696": {
+    hours: "[Seoul Forest] Open 24 hr; [Eco Forest] 05:30–21:30; [Insectarium] 11:00–16:00, closed Mondays and Tuesdays; [Butterfly Garden] 11:00–16:00, May–October only; [Visitor centre] 10:00–18:00 (10:00–17:00 November–February)",
+    tip: "Seoul Forest Station on the Suin-Bundang Line is the nearest stop; the insectarium is about ten minutes' walk from Exit 4. In winter the most useful indoor stop is the insectarium, a two-storey greenhouse with around 100 tropical plant species, beetles and tortoises. It is free, but the park's own site now lists it as open only 11:00–16:00 and closed on Mondays and Tuesdays. The outdoor butterfly garden opens only from May to October; in the colder months it moves to the insectarium's second floor. The Eco Forest, with its deer enclosure and raised walkway, is open 05:30–21:30; deer feed has not been sold since 2020. The car park has only 211 spaces and stops admitting cars when full, so the park asks visitors to come by public transport.",
+    checked: '2026-12-03',
+    override: true,
+  },
+  // BIFF Square — https://www.bsjunggu.go.kr/eng/index.junggu?menuCd=DOM_000001202002005000
+  "789805": {
+    tip: "Jagalchi Station (Line 1) Exit 7 is a short walk away, and Nampo Station is also close. Look down as you walk: the stretch between the former Buyoung Theatre and Lotte Cinema Daeyoung is paved with copper plates bearing festival winners' handprints. The square is busiest for street food in the evening, and the seed-filled ssiat hotteok stalls often have a queue. Gukje Market adjoins the square and Jagalchi Market is a short walk away, so the three are easily combined. Last winter the nearby Gwangbok-ro streets were lit for the Gwangbok-ro Winter Light Tree Festival (5 December to 22 February, 17:30–22:00); check the 2026–27 dates with Jung-gu.",
+    checked: '2026-12-03',
+  },
+  // Petite France — https://www.korea.kr/news/reporterView.do?newsId=148975534
+  "815994": {
+    tip: "Petite France shares a hillside with the Italian Village (Pinocchio and Da Vinci) next door, and a government travel report recommends seeing the Italian Village at the top first, then walking down through Petite France. Inside are Little Prince sculptures and exhibition rooms, furnished French house interiors and a small Eiffel Tower. From 7 November to 31 December 2026, children under 13 visiting with their family get in free. Without a car, take the train to Gapyeong Station and then bus 12, which was rerouted in June 2026 to pass Petite France; for the return, bus 30-5 runs to Cheongpyeong Station for trains back towards Seoul.",
+    checked: '2026-12-03',
+  },
+  // Busan Songdo Beach — https://www.busan.go.kr/eng/beaches/1326146
+  "1054924": {
+    fee: "Beach free; Busan Air Cruise cable car return: adults ₩19,000 (Crystal cabin ₩24,000); children ₩14,000 (Crystal ₩18,000)",
+    tip: "Outside the summer swimming season Songdo is a place for a seafront walk rather than a swim, and the beach itself is free. From Jagalchi Station (Line 1) Exit 1, buses 7, 26, 71 and 96 stop at Songdo Beach. The main draw in winter is the Busan Air Cruise cable car, which crosses the bay from the beach to Songdo Sky Park; a return ride costs ₩19,000 for adults, or ₩24,000 in a glass-floored Crystal cabin. In early December it runs 09:00–20:00, with ticket sales closing 30 minutes before the end, and sunset is around 17:10, so a late-afternoon ride gives you daylight one way and the lit-up bay on the return. The Sky Park end has the Sky Harbor observation deck.",
+    checked: '2026-12-03',
+  },
+  // Camellia Hill — https://www.jeju.com/blog/jeju-camellia-spots
+  "1624990": {
+    fee: "Adults ₩12,000; ages 13–18 and 65+ ₩10,000; ages 37 months–12 ₩9,000",
+    tip: "Winter is the main season here: the garden's many camellia varieties flower in turn from late autumn into spring, so early December is a sound choice even when gardens elsewhere on Jeju have little in bloom. From November to February it opens 08:30–18:00 and ticket sales stop at 17:00. The grounds are not lit and December sunsets come before closing time, so aim to arrive by mid-afternoon. Allow between 40 minutes and an hour and a half. The garden is in Andeok-myeon in the south-west of the island; parking is free, and a car or taxi is the simplest way to get there. The greenhouse is a useful fallback on a wet day, and small leashed dogs under 8 kg are allowed.",
+    checked: '2026-12-03',
+  },
+  // Busan Gamcheon Culture Village — https://www.visitbusan.net/v/8CX
+  "1998211": {
+    fee: "Free (stamp map sold at the information centre)",
+    tip: "The alleys are open at all hours, but this is a residential neighbourhood: the village information centre and most shops keep daytime hours (09:00–17:00 from November to February, 09:00–18:00 from March to October), visitors are asked to keep noise down, and drones are not allowed. From Toseong Station (Line 1) Exit 6, take village bus Saha 1-1, Seo-gu 2 or Seo-gu 2-2 to Gamjeong Elementary School, then walk about five minutes. Start at the small museum by the entrance, which explains the village's history, then buy the stamp map at the information centre and follow its route through the alleys. The Little Prince and desert fox figures overlooking the houses are the best-known photo spot. Arriving early in the day is the easiest way to avoid the crowds.",
+    checked: '2026-12-03',
+  },
+  // Camp Greaves DMZ Experience Center — https://www.dmzgondola.com/
+  "2376049": {
+    hours: "09:00–17:00 (ticket sales end 16:00); gondola 09:00–18:00",
+    closed: "Mondays and public holidays",
+    fee: "Gondola + Camp Greaves combined ticket: adults ₩13,000 (Crystal cabin ₩16,000); children ₩11,000 (Crystal ₩14,000)",
+    tip: "Individual visitors reach Camp Greaves by the Imjingak Peace Gondola, which crosses the Imjin River into the Civilian Control Zone; the road route over Tongil Bridge is only for pre-approved groups of 20 or more. Bring your passport, as you must fill in a security pledge and show ID at the boarding station before you are given a ticket. The gondola runs daily 09:00–18:00, but the camp is open 09:00–17:00, with ticket sales ending at 16:00, and is closed on Mondays and public holidays. A combined gondola and Camp Greaves ticket costs ₩13,000 for adults. Start at Gallery Greaves, the former bowling alley, which holds Korean War material. From Munsan Station a taxi takes about 13 minutes; trains to Imjingang Station run only a few times a day.",
+    checked: '2026-12-03',
+    override: true,
+  },
+  // Jagalchi Market — https://way4i.com/jagalchi-fish-market-busan-guide/
+  "2382544": {
+    tip: "There is no entry ticket; you pay for what you buy or eat. If you want seafood prepared on the spot, agree the weight-based price before buying and ask how it will be cooked and whether there is a separate preparation or service charge. Early morning is the time to watch the stalls set up with fewer people about; late morning to lunch is best for eating but busiest. Jagalchi Station (Line 1) Exit 10 and Nampo Station Exit 2 are both about a five-minute walk. The market is closed on the first and third Tuesdays of the month; Visit Busan also lists the fifth Tuesday, so check before any Tuesday visit. Cards are widely accepted but some stalls prefer cash. The Nampo-dong shopping streets next door make it easy to fill a half-day.",
+    checked: '2026-12-03',
+  },
+  // Huinnyeoul Culture Village — https://www.visitbusan.net/en/index.do?menuCd=DOM_000000301001001000&uc_seq=255&lang_cd=en
+  "2835497": {
+    tip: "Take Busan Metro Line 1 to Nampo Station, leave by Exit 6 and change to bus 7, 71 or 508 for the Baengnyeonsa Temple stop in Yeongseon-dong. The village is free and open every day, but these are lived-in homes and Busan asks visitors to respect residents, so keep voices down in the alleys. Fourteen lanes run between the main path and the sea, and the far end of the village links to the Jeoryeong Coastal Trail below, where the 70 m Huinnyeoul Coastal Tunnel, lit in colour, is a popular photo stop. A wall at the village entrance carries lines from the film The Attorney. There is paid parking at the entrance to the coastal trail.",
+    checked: '2026-12-03',
+  },
+  // Ikseon-dong Hanok Street — https://mediahub.seoul.go.kr/archives/2019534
+  "2943972": {
+    tip: "Jongno 3-ga Station Exit 4 (Lines 1, 3 and 5) is about 120 m from the alleys. The lanes are narrow and busy; daylight is better for the tiled roofs and timber, while after sunset the shop lights take over and the crowds grow. Most of the hanok now house cafés, restaurants and small shops, each with its own hours. Time Out ranked the Jongno 3-ga area first in its 2026 list of the world's coolest neighbourhoods, and Seoul city suggests a route that links Ikseon-dong with Seosulla-gil along the west wall of Jongmyo Shrine, the Nagwon musical instrument arcade (Exit 5) and, after dark, the street-tent bars near the station.",
+    checked: '2026-12-03',
+  },
+  // Insadong Cultural Street — https://mediahub.seoul.go.kr/archives/2019402
+  "3075115": {
+    tip: "Anguk Station (Line 3) Exit 6 brings you out at the northern end, near the Buk-Insadong Tourist Information Centre (10:00–18:00) and Ssamziegil, the spiral shopping arcade (10:30–20:30). The side alleys, with craft shops, galleries, second-hand bookshops and teahouses, reward more time than the main street. At the southern end, near Jonggak Station (Line 1), the Insa City Ruins Exhibition Hall opened in July 2026 in a basement at 18 Jongno 11-gil. It shows a Joseon-era back alley excavated in 2020–21 and preserved in place, with more than 400 early metal printing types found on the site. Entry and guided talks (11:00, 14:00 and 16:00) are free; it is closed on Mondays.",
+    checked: '2026-12-03',
+  },
 };
