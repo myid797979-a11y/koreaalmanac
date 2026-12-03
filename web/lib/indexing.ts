@@ -12,6 +12,14 @@
 // 9월 피크 때도 클릭은 공연·축제·허브·가이드가 받았고 장소 상세는 거의 0 이었다 — 잃을 것이 적다.
 // 페이지를 보강하면(place-notes·festival-overviews) 자동으로 다시 색인 대상이 된다.
 //
+// 2026-12-03 C안(사용자 결정): 11/14 이후에도 구글 노출 0(28일 노출 58). 사이트맵 1,167 중 장소 729 가 남았는데,
+// 노트 없는 약 600 곳은 "KTO 소개 800자+" 로 통과한 것 — 그 소개는 VisitKorea 영문 사이트와 같은 글이다.
+// 공식 사이트 글을 옮긴 페이지를 대량으로 내놓는 것 자체가 강등 사유라, 장소·축제는 사람이 쓴 글(노트·다시 쓴 소개)이
+// 있는 것만 남긴다. 대표 명소·가이드 링크·유네스코·소개 길이는 더 이상 근거가 아니다 — 보강하면 자동 복귀.
+// 단 그 페이지들은 googlebot 에만 noindex(GOOGLE_NOINDEX) — Bing 은 강등이 없고 이 페이지들로 노출·Copilot 인용을
+// 받고 있다(Bing WMT 3개월 클릭 359·AI 인용 5.8K). Bing 에는 app/sitemap-bing.xml 로 따로 알린다.
+// 사이트맵 1,167 → 456 (+ Bing 전용 658).
+//
 // ⚠ robots 메타는 <head> 에 들어가므로 freshness 해시(v4 부터 head 제외)에 잡히지 않는다.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -20,6 +28,7 @@ import type { Festival } from '@/lib/data';
 import type { Place } from '@/lib/places';
 import { TOP_PICKS } from '@/lib/place-rank';
 import { PLACE_GUIDE } from '@/lib/guides';
+import { FESTIVAL_OVERVIEWS } from '@/lib/festival-overviews';
 import { englishReady, type CultureEvent } from '@/lib/culture';
 
 /** 장소 소개가 이보다 짧으면 얇은 페이지로 본다 */
@@ -33,6 +42,12 @@ export const CULTURE_MIN_OVERVIEW = 200;
 
 export const NOINDEX: Metadata['robots'] = {
   index: false, follow: true,
+  googleBot: { index: false, follow: true },
+};
+
+/** 구글에만 noindex — Bing 은 강등이 없고 장소 페이지로 노출·Copilot 인용을 받고 있어 그대로 둔다 (C안) */
+export const GOOGLE_NOINDEX: Metadata['robots'] = {
+  index: true, follow: true,
   googleBot: { index: false, follow: true },
 };
 
@@ -60,22 +75,45 @@ const GUIDE_LINKED: Set<string> = (() => {
   return ids;
 })();
 
-/** 소개가 충분하고 시간·휴무·요금 중 하나라도 있으면서(기본 조건),
- *  사람 손이 갔거나(노트·대표 명소·가이드 링크·유네스코) KTO 소개가 풍부한 곳만. 음식점은 소개 길이로 넣지 않는다. */
+/** 소개가 충분하고 시간·휴무·요금 중 하나라도 있으면서(기본 조건), 사람이 쓴 노트(place-notes)가 있는 곳만 (C안). */
 export function placeIndexable(p: Place): boolean {
   const body = (p.overview ?? '').length + (p.tip ?? '').length;
   if (body < PLACE_MIN_OVERVIEW || !(p.hours || p.closed || p.fee)) return false;
-  if (p.tip || TOP.has(p.id) || GUIDE_LINKED.has(p.id) || /UNESCO/i.test(p.title)) return true;
+  return !!p.tip;
+}
+
+/** C안 이전 기준 — 노트가 붙으면 바로 색인될 후보(보강 우선순위 목록용) */
+export function placeCandidate(p: Place): boolean {
+  if (p.tip) return false;
+  if ((p.overview ?? '').length < PLACE_MIN_OVERVIEW || !(p.hours || p.closed || p.fee)) return false;
+  if (TOP.has(p.id) || GUIDE_LINKED.has(p.id) || /UNESCO/i.test(p.title)) return true;
   return p.cat !== 'food' && (p.overview ?? '').length >= PLACE_RICH_OVERVIEW;
 }
 
-/** 예정·진행 중이거나 끝난 지 14일 이내인 축제만.
+/** 예정·진행 중이거나 끝난 지 14일 이내이면서, 사람 손이 간(회차 노트 또는 다시 쓴 소개) 축제만 (C안).
  *  KTO 중복 레코드(DUP_OF)는 여기서 다루지 않는다 — canonical 로 처리 중이고, noindex 를 겹치면 신호가 엇갈린다. */
 export function festivalIndexable(f: Festival, t: string): boolean {
+  if (!f.tip && !FESTIVAL_OVERVIEWS[f.id]) return false;
   return (f.end ?? f.start ?? '') >= ymdMinus(t, FESTIVAL_GRACE_DAYS);
 }
 
 /** 진행 중·예정이고 영어로 옮겨졌으며 소개가 있는 전시·전통공연만 */
 export function cultureIndexable(c: CultureEvent, t: string): boolean {
   return c.end >= t && englishReady(c) && (c.overview ?? '').length >= CULTURE_MIN_OVERVIEW;
+}
+
+/** C안 이전 축제 기준(날짜만) — 손이 안 갔어도 Bing 에는 남긴다 */
+export function festivalCandidate(f: Festival, t: string): boolean {
+  return !festivalIndexable(f, t) && (f.end ?? f.start ?? '') >= ymdMinus(t, FESTIVAL_GRACE_DAYS);
+}
+
+/** 장소 상세의 robots: 색인 / 구글만 제외(Bing 유지) / 전부 제외 */
+export function placeRobots(p: Place): Metadata['robots'] | undefined {
+  if (placeIndexable(p)) return undefined;
+  return placeCandidate(p) ? GOOGLE_NOINDEX : NOINDEX;
+}
+
+export function festivalRobots(f: Festival, t: string): Metadata['robots'] | undefined {
+  if (festivalIndexable(f, t)) return undefined;
+  return festivalCandidate(f, t) ? GOOGLE_NOINDEX : NOINDEX;
 }

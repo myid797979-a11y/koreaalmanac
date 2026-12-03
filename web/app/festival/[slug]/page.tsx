@@ -13,7 +13,7 @@ import {
   festivals, allFestivals, DUP_OF, bySlug, status, dateRange, daysUntil, today,
   icsHref, MONTH_SLUGS, MONTHS_FULL, categoryLabel, uniqueTitle, isFree } from '@/lib/data';
 import { festivalJsonLd, breadcrumbJsonLd, ldStr } from '@/lib/jsonld';
-import { festivalIndexable, NOINDEX } from '@/lib/indexing';
+import { festivalRobots } from '@/lib/indexing';
 
 const LONG_MO = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const longDate = (ymd: string) => `${Number(ymd.slice(8, 10))} ${LONG_MO[Number(ymd.slice(5, 7)) - 1]} ${ymd.slice(0, 4)}`;
@@ -38,8 +38,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description,
     // KTO 중복 레코드면 원래 레코드를 정규 URL 로 (lib/data DUP_OF)
     ...(DUP_OF.has(f.id) ? { alternates: { canonical: '/festival/' + DUP_OF.get(f.id)!.slug + '/' } } : {}),
-    // 끝난 지 60일 넘은 회차는 색인 제외 (lib/indexing). 중복 레코드는 canonical 만 — 둘을 겹치지 않는다.
-    ...(!DUP_OF.has(f.id) && !festivalIndexable(f, today()) ? { robots: NOINDEX } : {}),
+    // 색인 기준은 lib/indexing (C안: 손이 안 간 회차는 구글에서만 제외). 중복 레코드는 canonical 만 — 둘을 겹치지 않는다.
+    ...(!DUP_OF.has(f.id) && festivalRobots(f, today()) ? { robots: festivalRobots(f, today()) } : {}),
     openGraph: {
       title: f.title,
       description,
